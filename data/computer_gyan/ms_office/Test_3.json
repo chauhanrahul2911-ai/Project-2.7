@@ -1,0 +1,152 @@
+[
+  {
+    "q": "MS Word માં 'Bookmark' ઉમેરવા માટે કયો ટેબ (Tab) વપરાય છે?",
+    "options": ["Home", "Insert", "References", "Mailing"],
+    "correct": 1,
+    "explanation": "ડોક્યુમેન્ટમાં ચોક્કસ સ્થાન કે શબ્દને ચિહ્નિત કરવા Bookmark નો વિકલ્પ Insert ટેબમાં હોય છે."
+  },
+  {
+    "q": "MS Word માં 'Footnote' ઉમેરવા માટેની શોર્ટકટ કી કઈ છે?",
+    "options": ["Ctrl + Alt + F", "Ctrl + Shift + F", "Alt + Shift + F", "Ctrl + F"],
+    "correct": 0,
+    "explanation": "પેજના તળિયે નોંધ (Footnote) ઉમેરવા માટે Ctrl + Alt + F શોર્ટકટ કી વપરાય છે."
+  },
+  {
+    "q": "MS Word માં 'Track Changes' ચાલુ કે બંધ કરવા કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + Shift + E", "Ctrl + Alt + E", "Shift + F5", "Ctrl + E"],
+    "correct": 0,
+    "explanation": "Review ટેબમાં રહેલું Track Changes ફીચર Ctrl + Shift + E થી ચાલુ કે બંધ કરી શકાય છે."
+  },
+  {
+    "q": "MS Word માં લખાણનું 'Hanging Indent' કરવા કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + T", "Ctrl + M", "Ctrl + L", "Ctrl + J"],
+    "correct": 0,
+    "explanation": "ફકરાની પહેલી લીટી સિવાયની લીટીઓને અંદર ખસેડવા (Hanging Indent) Ctrl + T વપરાય છે."
+  },
+  {
+    "q": "MS Word માં 'Clear Formatting' કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + Spacebar", "Ctrl + Shift + N", "Alt + Spacebar", "Ctrl + Q"],
+    "correct": 0,
+    "explanation": "પસંદ કરેલા લખાણ પરની ફોર્મેટિંગ અસર દૂર કરવા Ctrl + Spacebar (અથવા Clear All Formatting) વપરાય છે."
+  },
+  {
+    "q": "MS Excel માં 'AVERAGEIF' ફંક્શનનો ઉપયોગ શું છે?",
+    "options": ["બધા સેલની સરેરાશ", "શરતને આધારે સરેરાશ શોધવી", "મહત્તમ મૂલ્ય શોધવું", "તારીખ ગણવી"],
+    "correct": 1,
+    "explanation": "=AVERAGEIF(range, criteria, [average_range]) આપેલી શરત પૂરી કરતા સેલની સરેરાશ કાઢે છે."
+  },
+  {
+    "q": "MS Excel માં 'COUNTIF' ફંક્શન શેના માટે વપરાય છે?",
+    "options": ["ખાલી સેલ ગણવા", "ચોક્કસ શરત મુજબ સેલની સંખ્યા ગણવા", "સરવાળો કરવા", "ટેક્સ્ટ બદલવા"],
+    "correct": 1,
+    "explanation": "=COUNTIF(range, criteria) આપેલી શરતને અનુરૂપ કેટલા સેલ છે તેની ગણતરી કરે છે."
+  },
+  {
+    "q": "MS Excel માં શૂન્ય (0) વડે ભાગાકાર થાય ત્યારે કઈ એરર આવે છે?",
+    "options": ["#NAME?", "#REF!", "#DIV/0!", "#VALUE!"],
+    "correct": 2,
+    "explanation": "કોઈ સંખ્યાને 0 અથવા ખાલી સેલ વડે ભાગવામાં આવે ત્યારે #DIV/0! એરર દેખાય છે."
+  },
+  {
+    "q": "MS Excel માં ફોર્મ્યુલામાં અમાન્ય નામ કે ભૂલભરેલું ફંક્શન હોય ત્યારે કઈ એરર આવે છે?",
+    "options": ["#NAME?", "#N/A", "#NUM!", "#NULL!"],
+    "correct": 0,
+    "explanation": "ફંક્શનના નામમાં જોડણીની ભૂલ હોય ત્યારે Excel માં #NAME? એરર દેખાય છે."
+  },
+  {
+    "q": "MS Excel માં 'Absolute Cell Reference' દર્શાવવા કઈ નિશાની વપરાય છે?",
+    "options": ["&", "%", "$", "@"],
+    "correct": 2,
+    "explanation": "કોપી કરતી વખતે Row અથવા Column ન બદલાય તે માટે $ (જેમ કે $A$1) વપરાય છે; F4 કીથી તે ટૉગલ થાય છે."
+  },
+  {
+    "q": "MS Excel માં 'SUMIFS' અને 'SUMIF' વચ્ચે મુખ્ય તફાવત શું છે?",
+    "options": ["SUMIFS માં એકથી વધુ શરતો મૂકી શકાય છે", "SUMIFS માત્ર ટેક્સ્ટ માટે છે", "SUMIF માં ચાર્ટ બને છે", "કોઈ તફાવત નથી"],
+    "correct": 0,
+    "explanation": "SUMIF એક શરત પર સરવાળો કરે છે, જ્યારે SUMIFS એકસાથે બહુવિધ શરતો (Multiple Criteria) પર સરવાળો કરે છે."
+  },
+  {
+    "q": "MS Excel માં 'Data Validation' નો ઉપયોગ શેના માટે થાય છે?",
+    "options": ["સેલમાં દાખલ થતા ડેટા પર નિયંત્રણ રાખવા", "ફાઇલ કમ્પ્રેસ કરવા", "પ્રિન્ટ સેટ કરવા", "મેક્રો રેકોર્ડ કરવા"],
+    "correct": 0,
+    "explanation": "Data Validation દ્વારા ડ્રોપ-ડાઉન લિસ્ટ, ચોક્કસ રેન્જ કે તારીખ જેવા નિયમો સેટ કરી શકાય છે."
+  },
+  {
+    "q": "MS Excel માં 'Goal Seek' કયા ટેબ હેઠળ મળે છે?",
+    "options": ["Insert", "Data", "Review", "Formulas"],
+    "correct": 1,
+    "explanation": "Goal Seek એ What-If Analysis નો ભાગ છે, જે Data ટેબમાં મળે છે."
+  },
+  {
+    "q": "MS Excel માં 'XLOOKUP' કયા વર્ઝનથી મુખ્યત્વે ઉપલબ્ધ બન્યું છે?",
+    "options": ["Excel 2003", "Excel 2007", "Microsoft 365 / Excel 2021+", "Excel 97"],
+    "correct": 2,
+    "explanation": "XLOOKUP એ VLOOKUP/HLOOKUP નો આધુનિક વિકલ્પ છે, જે Microsoft 365 અને નવા Excel વર્ઝનમાં ઉપલબ્ધ છે."
+  },
+  {
+    "q": "MS PowerPoint માં 'Rehearse Timings' નો ઉપયોગ શું છે?",
+    "options": ["સ્લાઇડ ડિલીટ કરવા", "દરેક સ્લાઇડ માટે બોલવાનો સમય રેકોર્ડ કરવા", "ફોન્ટ બદલવા", "વિડિયો એક્સપોર્ટ કરવા"],
+    "correct": 1,
+    "explanation": "પ્રેઝન્ટેશન આપતી વખતે દરેક સ્લાઇડનો સમય માપવા અને સેવ કરવા Rehearse Timings વપરાય છે."
+  },
+  {
+    "q": "MS PowerPoint માં 'Animation Pane' ખોલવા કયા ટેબમાં જવું પડે છે?",
+    "options": ["Transitions", "Animations", "Design", "Slide Show"],
+    "correct": 1,
+    "explanation": "સ્લાઇડના ઓબ્જેક્ટ્સના એનિમેશનનો ક્રમ અને સમય ગોઠવવા Animations ટેબમાં Animation Pane હોય છે."
+  },
+  {
+    "q": "MS PowerPoint માં પ્રેઝન્ટેશનને 'PDF' તરીકે સેવ કરવા માટે કયો વિકલ્પ વપરાય છે?",
+    "options": ["File > Export / Save As", "Home > Paste", "View > Outline", "Insert > Object"],
+    "correct": 0,
+    "explanation": "File > Save As અથવા File > Export દ્વારા PDF ફોર્મેટ પસંદ કરીને પ્રેઝન્ટેશન સેવ કરી શકાય છે."
+  },
+  {
+    "q": "MS PowerPoint માં 'Presenter View' નો ફાયદો શું છે?",
+    "options": ["માત્ર બ્લેક સ્ક્રીન બતાવે છે", "પ્રેક્ષકોને માત્ર સ્લાઇડ અને રજૂ કરનારને નોંધો તથા સમય દેખાય છે", "ઓટોમેટિક પ્રિન્ટ કાઢે છે", "ફોન્ટ લોક કરે છે"],
+    "correct": 1,
+    "explanation": "Presenter View માં સ્પીકરને Speaker Notes, Next Slide અને Timer દેખાય છે, જ્યારે સ્ક્રીન પર માત્ર વર્તમાન સ્લાઇડ જાય છે."
+  },
+  {
+    "q": "MS Office માં 'Macro' રેકોર્ડ કરવાનો મુખ્ય હેતુ શું છે?",
+    "options": ["વારંવાર થતી ક્રિયાઓનું ઓટોમેશન", "ઈમેલ મોકલવો", "ઈમેજ ક્રોપ કરવી", "સ્પેલિંગ સુધારવું"],
+    "correct": 0,
+    "explanation": "Macro દ્વારા પુનરાવર્તિત થતા પગલાં રેકોર્ડ કરીને એક ક્લિકમાં ચલાવી શકાય છે."
+  },
+  {
+    "q": "MS Office Template ફાઇલનું સામાન્ય Word એક્સટેન્શન કયું છે?",
+    "options": [".docx", ".dotx", ".docm", ".xltm"],
+    "correct": 1,
+    "explanation": "Word Template માટે .dotx (અને મેક્રો સાથે હોય તો .dotm) એક્સટેન્શન વપરાય છે."
+  },
+  {
+    "q": "MS Excel માં 'CONCATENATE' અથવા 'TEXTJOIN' નો ઉપયોગ શેના માટે થાય છે?",
+    "options": ["બે કે વધુ ટેક્સ્ટને જોડવા", "સંખ્યાઓનો ભાગાકાર કરવા", "કોલમ ડિલીટ કરવા", "ચાર્ટ છુપાવવા"],
+    "correct": 0,
+    "explanation": "જુદા-જુદા સેલના લખાણને એકસાથે જોડવા (Merge text) CONCATENATE, CONCAT કે TEXTJOIN વપરાય છે."
+  },
+  {
+    "q": "MS Word માં 'Navigation Pane' ખોલવા કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + F", "Ctrl + H", "Ctrl + G", "Ctrl + L"],
+    "correct": 0,
+    "explanation": "Ctrl + F દબાવવાથી ડાબી બાજુ Navigation Pane ખુલે છે, જ્યાંથી Headings, Pages અને Results શોધી શકાય છે."
+  },
+  {
+    "q": "MS Excel માં 'Go To' ડાયલોગ બોક્સ ખોલવા કઈ ફંક્શન કી વપરાય છે?",
+    "options": ["F2", "F5", "F7", "F9"],
+    "correct": 1,
+    "explanation": "ચોક્કસ સેલ કે રેન્જ પર સીધા જવા માટે F5 (Go To) કી વપરાય છે."
+  },
+  {
+    "q": "MS Word માં 'Landscape' પેજ ઓરિએન્ટેશન ક્યારે વધુ ઉપયોગી છે?",
+    "options": ["લાંબા નિબંધ માટે", "પહોળા ટેબલ કે ચાર્ટ માટે", "માત્ર કવર પેજ માટે", "ફૂટનોટ માટે"],
+    "correct": 1,
+    "explanation": "વધુ કોલમ ધરાવતા ટેબલ, ચાર્ટ કે ડાયગ્રામ સરળતાથી સમાવવા Landscape ઓરિએન્ટેશન ઉપયોગી થાય છે."
+  },
+  {
+    "q": "MS Office 365 / Microsoft 365 માં ફાઇલો ઓટોમેટિક ક્લાઉડમાં સેવ કરવા કઈ સેવા વપરાય છે?",
+    "options": ["Google Drive", "OneDrive", "iCloud", "Dropbox"],
+    "correct": 1,
+    "explanation": "Microsoft 365 માં AutoSave અને ક્લાઉડ સ્ટોરેજ માટે OneDrive નો ઉપયોગ થાય છે."
+  }
+]

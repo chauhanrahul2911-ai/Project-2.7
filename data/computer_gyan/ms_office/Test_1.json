@@ -1,0 +1,152 @@
+[
+  {
+    "q": "MS Word નું ડિફોલ્ટ ફાઇલ એક્સટેન્શન (2007 અને ત્યારબાદના વર્ઝન) શું છે?",
+    "options": [".doc", ".docx", ".txt", ".rtf"],
+    "correct": 1,
+    "explanation": "MS Word 2007 અને તેના પછીના તમામ વર્ઝનમાં ડિફોલ્ટ ફાઇલ એક્સટેન્શન .docx હોય છે."
+  },
+  {
+    "q": "MS Word માં લખાણને બોલ્ડ (Bold) કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + I", "Ctrl + U", "Ctrl + B", "Ctrl + E"],
+    "correct": 2,
+    "explanation": "પસંદ કરેલા લખાણને ઘાટું (Bold) કરવા માટે Ctrl + B શોર્ટકટ કી વપરાય છે."
+  },
+  {
+    "q": "MS Word માં લખાણને ઇટાલિક (Italic - ત્રાસું) કરવા કઈ શોર્ટકટ કીનો ઉપયોગ થાય છે?",
+    "options": ["Ctrl + I", "Ctrl + T", "Ctrl + L", "Ctrl + R"],
+    "correct": 0,
+    "explanation": "લખાણને ત્રાસું (Italic) કરવા માટે Ctrl + I વપરાય છે."
+  },
+  {
+    "q": "MS Word માં સ્પેલિંગ અને ગ્રામર (Spelling & Grammar) ચકાસવા કઈ ફંક્શન કી વપરાય છે?",
+    "options": ["F5", "F7", "F9", "F12"],
+    "correct": 1,
+    "explanation": "ડોક્યુમેન્ટમાં જોડણી અને વ્યાકરણની ભૂલો તપાસવા F7 કી દબાવવામાં આવે છે."
+  },
+  {
+    "q": "MS Word માં 'Save As' ડાયલોગ બોક્સ ખોલવા માટે કઈ ફંક્શન કી વપરાય છે?",
+    "options": ["F2", "F8", "F10", "F12"],
+    "correct": 3,
+    "explanation": "ફાઇલને નવા નામ કે લોકેશન સાથે સેવ (Save As) કરવા F12 કી વપરાય છે."
+  },
+  {
+    "q": "MS Word માં આખું ડોક્યુમેન્ટ એકસાથે સિલેક્ટ (Select All) કરવા કઈ કી વપરાય છે?",
+    "options": ["Ctrl + A", "Ctrl + S", "Ctrl + D", "Ctrl + G"],
+    "correct": 0,
+    "explanation": "Ctrl + A દબાવવાથી ડોક્યુમેન્ટમાં રહેલું તમામ લખાણ એકસાથે સિલેક્ટ થાય છે."
+  },
+  {
+    "q": "MS Word માં લખાણને પેજની બરાબર વચ્ચે (Center Align) લાવવા કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + C", "Ctrl + E", "Ctrl + J", "Ctrl + M"],
+    "correct": 1,
+    "explanation": "લખાણને Center Align કરવા માટે Ctrl + E નો ઉપયોગ થાય છે."
+  },
+  {
+    "q": "MS Word માં 'Find and Replace' બોક્સ ખોલવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + F", "Ctrl + R", "Ctrl + H", "Ctrl + K"],
+    "correct": 2,
+    "explanation": "કોઈ શબ્દ શોધીને તેની જગ્યાએ બીજો શબ્દ બદલવા (Replace) Ctrl + H વપરાય છે."
+  },
+  {
+    "q": "MS Word માં હાયપરલિંક (Hyperlink) ઉમેરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + L", "Ctrl + H", "Ctrl + K", "Ctrl + P"],
+    "correct": 2,
+    "explanation": "ડોક્યુમેન્ટમાં વેબસાઇટ કે અન્ય ફાઇલની Hyperlink ઉમેરવા Ctrl + K વપરાય છે."
+  },
+  {
+    "q": "MS Word માં પેજનું ડિફોલ્ટ ઓરિએન્ટેશન (Orientation) કયું હોય છે?",
+    "options": ["Landscape", "Portrait", "Square", "Wide"],
+    "correct": 1,
+    "explanation": "MS Word માં પેજ સામાન્ય રીતે ઊભું એટલે કે Portrait ઓરિએન્ટેશનમાં ખુલે છે."
+  },
+  {
+    "q": "MS Excel માં આડી હરોળ (Horizontal Lines) ને શું કહેવાય છે?",
+    "options": ["Column", "Row", "Cell", "Formula Bar"],
+    "correct": 1,
+    "explanation": "MS Excel માં આડી હરોળને Row (જે 1, 2, 3 થી ઓળખાય છે) કહેવાય છે."
+  },
+  {
+    "q": "MS Excel માં ઊભા સ્તંભ (Vertical Lines) ને શું કહેવામાં આવે છે?",
+    "options": ["Row", "Cell", "Column", "Sheet"],
+    "correct": 2,
+    "explanation": "MS Excel માં ઊભા સ્તંભને Column (જે A, B, C થી ઓળખાય છે) કહેવાય છે."
+  },
+  {
+    "q": "MS Excel માં Row અને Column ના છેદવાથી બનતા ખાનાને શું કહેવાય?",
+    "options": ["Box", "Cell", "Table", "Field"],
+    "correct": 1,
+    "explanation": "Row અને Column ભેગા થવાથી બનતા લંબચોરસ ખાનાને Cell કહેવામાં આવે છે."
+  },
+  {
+    "q": "MS Excel માં ડિફોલ્ટ ફાઇલ એક્સટેન્શન (નવા વર્ઝન મુજબ) શું હોય છે?",
+    "options": [".xls", ".xlsx", ".xlsm", ".csv"],
+    "correct": 1,
+    "explanation": "MS Excel 2007 અને ત્યારબાદના વર્ઝનમાં ડિફોલ્ટ ફાઇલ એક્સટેન્શન .xlsx હોય છે."
+  },
+  {
+    "q": "MS Excel માં આપેલી સંખ્યાઓનો સરવાળો કરવા માટે કયું ફંક્શન વપરાય છે?",
+    "options": ["=ADD()", "=TOTAL()", "=SUM()", "=PLUS()"],
+    "correct": 2,
+    "explanation": "સંખ્યાઓનો સરવાળો કરવા માટે Excel માં =SUM() ફંક્શનનો ઉપયોગ થાય છે."
+  },
+  {
+    "q": "MS Excel માં સૌથી મોટી સંખ્યા શોધવા માટે કયું ફંક્શન વપરાય છે?",
+    "options": ["=HIGH()", "=MAX()", "=BIG()", "=TOP()"],
+    "correct": 1,
+    "explanation": "આપેલી રેન્જમાંથી સૌથી મોટી સંખ્યા શોધવા માટે =MAX() ફંક્શન વપરાય છે."
+  },
+  {
+    "q": "MS Excel માં સૌથી નાની સંખ્યા શોધવા માટે કયું ફંક્શન વપરાય છે?",
+    "options": ["=MIN()", "=LOW()", "=SMALL()", "=LESS()"],
+    "correct": 0,
+    "explanation": "આપેલી રેન્જમાંથી સૌથી નાની સંખ્યા શોધવા માટે =MIN() ફંક્શન વપરાય છે."
+  },
+  {
+    "q": "MS Excel માં સરેરાશ (Average) શોધવા માટેનું સાચું ફંક્શન કયું છે?",
+    "options": ["=AVG()", "=AVERAGE()", "=MEAN()", "=MID()"],
+    "correct": 1,
+    "explanation": "Excel માં સરેરાશ શોધવા માટે =AVERAGE() ફંક્શન લખવામાં આવે છે."
+  },
+  {
+    "q": "MS Excel માં ચાલુ સેલ (Active Cell) નું એડ્રેસ ક્યાં જોવા મળે છે?",
+    "options": ["Formula Bar", "Status Bar", "Name Box", "Title Bar"],
+    "correct": 2,
+    "explanation": "Active Cell નું એડ્રેસ (જેમ કે A1, B5) Name Box માં દેખાય છે."
+  },
+  {
+    "q": "MS PowerPoint માં બનતી ફાઇલનું ડિફોલ્ટ એક્સટેન્શન (નવા વર્ઝન મુજબ) શું છે?",
+    "options": [".ppt", ".pptx", ".pps", ".potx"],
+    "correct": 1,
+    "explanation": "MS PowerPoint 2007 અને ત્યારબાદના વર્ઝનમાં ફાઇલ એક્સટેન્શન .pptx હોય છે."
+  },
+  {
+    "q": "MS PowerPoint માં પ્રેઝન્ટેશનના એક પેજને શું કહેવામાં આવે છે?",
+    "options": ["Sheet", "Document", "Slide", "Page"],
+    "correct": 2,
+    "explanation": "પાવરપોઇન્ટ પ્રેઝન્ટેશનના દરેક પેજને Slide કહેવામાં આવે છે."
+  },
+  {
+    "q": "MS PowerPoint માં નવી સ્લાઇડ (New Slide) ઉમેરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + N", "Ctrl + M", "Ctrl + S", "Ctrl + D"],
+    "correct": 1,
+    "explanation": "Ctrl + N થી નવું પ્રેઝન્ટેશન ખુલે છે, જ્યારે Ctrl + M થી ચાલુ પ્રેઝન્ટેશનમાં નવી સ્લાઇડ ઉમેરાય છે."
+  },
+  {
+    "q": "MS PowerPoint માં ચાલુ સ્લાઇડથી (From Current Slide) સ્લાઇડ શો શરૂ કરવા કઈ કી વપરાય છે?",
+    "options": ["F5", "Shift + F5", "Ctrl + F5", "Alt + F5"],
+    "correct": 1,
+    "explanation": "પહેલી સ્લાઇડથી શો શરૂ કરવા F5 અને ચાલુ સ્લાઇડથી શો શરૂ કરવા Shift + F5 વપરાય છે."
+  },
+  {
+    "q": "MS PowerPoint માં ચાલુ સ્લાઇડ શો બંધ (End) કરવા કઈ કી દબાવવામાં આવે છે?",
+    "options": ["Enter", "Spacebar", "Esc", "Tab"],
+    "correct": 2,
+    "explanation": "સ્લાઇડ શો દરમિયાન Esc (Escape) કી દબાવવાથી સ્લાઇડ શો બંધ થઈ જાય છે."
+  },
+  {
+    "q": "MS Word માં 'Undo' કરેલી ક્રિયાને ફરીથી પાછી લાવવા (Redo) કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + Z", "Ctrl + Y", "Ctrl + X", "Ctrl + W"],
+    "correct": 1,
+    "explanation": "Undo કરેલી ક્રિયાને પુનઃ લાવવા માટે Redo (Ctrl + Y) નો ઉપયોગ થાય છે."
+  }
+]

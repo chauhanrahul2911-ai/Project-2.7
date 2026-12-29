@@ -1,0 +1,152 @@
+[
+  {
+    "q": "MS Word માં લખાણને જમણી બાજુ (Right Align) ગોઠવવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + L", "Ctrl + R", "Ctrl + J", "Ctrl + E"],
+    "correct": 1,
+    "explanation": "લખાણને Right Align કરવા માટે Ctrl + R શોર્ટકટ કી વપરાય છે."
+  },
+  {
+    "q": "MS Word માં લખાણને બંને બાજુથી સરખું (Justify) કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + J", "Ctrl + K", "Ctrl + M", "Ctrl + Q"],
+    "correct": 0,
+    "explanation": "ફકરાની ડાબી અને જમણી બંને બાજુ સરખી કરવા માટે Ctrl + J વપરાય છે."
+  },
+  {
+    "q": "MS Word માં 'Print Preview' અથવા 'Print' વિન્ડો ખોલવા કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + I", "Ctrl + P", "Ctrl + O", "Ctrl + T"],
+    "correct": 1,
+    "explanation": "ડોક્યુમેન્ટ પ્રિન્ટ કરવા અથવા પ્રિન્ટ પ્રિવ્યુ જોવા માટે Ctrl + P વપરાય છે."
+  },
+  {
+    "q": "MS Word માં 'Page Break' દાખલ કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + Enter", "Shift + Enter", "Alt + Enter", "Ctrl + Shift + Enter"],
+    "correct": 0,
+    "explanation": "ચાલુ જગ્યાએથી નવા પેજ પર જવા માટે Page Break (Ctrl + Enter) વપરાય છે."
+  },
+  {
+    "q": "MS Word માં Line Spacing 1.5 કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + 1", "Ctrl + 2", "Ctrl + 5", "Ctrl + 0"],
+    "correct": 2,
+    "explanation": "MS Word માં Ctrl + 1 થી Single, Ctrl + 2 થી Double અને Ctrl + 5 થી 1.5 Line Spacing થાય છે."
+  },
+  {
+    "q": "MS Word માં 'Header' અને 'Footer' કયા ટેબ (Tab) હેઠળ આવે છે?",
+    "options": ["Home", "Insert", "Layout", "Review"],
+    "correct": 1,
+    "explanation": "Header, Footer અને Page Number ઉમેરવાનો વિકલ્પ Insert ટેબમાં હોય છે."
+  },
+  {
+    "q": "MS Word માં 'Mail Merge' સુવિધાનો મુખ્ય ઉપયોગ શેના માટે થાય છે?",
+    "options": ["ફોટો એડિટ કરવા", "એકસાથે અનેક લોકોને પત્ર કે લેબલ મોકલવા", "ચાર્ટ બનાવવા", "ટેબલ લોક કરવા"],
+    "correct": 1,
+    "explanation": "Mail Merge દ્વારા એક જ ડોક્યુમેન્ટને અલગ-અલગ સરનામા/નામ સાથે અનેક લોકો માટે તૈયાર કરી શકાય છે."
+  },
+  {
+    "q": "MS Word માં 'Thesaurus' (સમાનાર્થી શબ્દો) ખોલવા કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Shift + F7", "Ctrl + F7", "Alt + F7", "F7"],
+    "correct": 0,
+    "explanation": "શબ્દના સમાનાર્થી કે વિરોધી શબ્દો જોવા માટે Shift + F7 વપરાય છે."
+  },
+  {
+    "q": "MS Excel માં 'COUNT' ફંક્શન શું ગણે છે?",
+    "options": ["માત્ર ખાલી સેલ", "માત્ર સંખ્યા (Numeric) ધરાવતા સેલ", "માત્ર ટેક્સ્ટ ધરાવતા સેલ", "બધા જ સેલ"],
+    "correct": 1,
+    "explanation": "=COUNT() ફંક્શન આપેલી રેન્જમાં માત્ર નંબર ધરાવતા સેલની સંખ્યા ગણે છે."
+  },
+  {
+    "q": "MS Excel માં 'COUNTA' ફંક્શન શું ગણે છે?",
+    "options": ["માત્ર ખાલી સેલ", "ખાલી ન હોય તેવા (Non-empty) સેલ", "માત્ર ફોર્મ્યુલા ધરાવતા સેલ", "માત્ર તારીખ"],
+    "correct": 1,
+    "explanation": "=COUNTA() ફંક્શન નંબર, ટેક્સ્ટ સહિતના તમામ બિન-ખાલી સેલની સંખ્યા ગણે છે."
+  },
+  {
+    "q": "MS Excel માં 'IF' ફંક્શનનો મુખ્ય ઉપયોગ શું છે?",
+    "options": ["શરત (Condition) મુજબ પરિણામ આપવા", "ચાર્ટ દોરવા", "કોલમ છુપાવવા", "ફાઇલ મર્જ કરવા"],
+    "correct": 0,
+    "explanation": "=IF(condition, true_value, false_value) શરત સાચી હોય કે ખોટી તે મુજબ મૂલ્ય આપે છે."
+  },
+  {
+    "q": "MS Excel માં ચાલુ Row માં પહેલાં સેલ (Column A) પર જવા કઈ કી વપરાય છે?",
+    "options": ["Home", "Ctrl + Home", "End", "Tab"],
+    "correct": 0,
+    "explanation": "Home કી દબાવવાથી કર્સર ચાલુ હરોળના શરૂઆતના સેલ પર જાય છે; Ctrl + Home થી A1 પર જાય છે."
+  },
+  {
+    "q": "MS Excel માં આખી Row સિલેક્ટ કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + Space", "Shift + Space", "Alt + Space", "Ctrl + Shift + Space"],
+    "correct": 1,
+    "explanation": "Shift + Space થી આખી Row અને Ctrl + Space થી આખો Column સિલેક્ટ થાય છે."
+  },
+  {
+    "q": "MS Excel માં 'Pivot Table' શેના માટે વપરાય છે?",
+    "options": ["સ્લાઇડ ડિઝાઇન કરવા", "મોટા ડેટાનો સારાંશ (Summarize) અને વિશ્લેષણ કરવા", "સ્પેલિંગ તપાસવા", "પેજ બોર્ડર આપવા"],
+    "correct": 1,
+    "explanation": "Pivot Table દ્વારા મોટા ડેટાને સરળતાથી ગ્રૂપ કરીને સારાંશ અને રિપોર્ટ બનાવી શકાય છે."
+  },
+  {
+    "q": "MS Excel માં 'Freeze Panes' નો ઉપયોગ શું છે?",
+    "options": ["ફાઇલ લોક કરવી", "સ્ક્રોલ કરતી વખતે હેડર Row/Column સ્થિર રાખવા", "ચાર્ટ ફ્રીઝ કરવો", "ફોર્મ્યુલા છુપાવવા"],
+    "correct": 1,
+    "explanation": "Freeze Panes થી લાંબો ડેટા સ્ક્રોલ કરતી વખતે પણ હેડિંગ દેખાતું રહે છે."
+  },
+  {
+    "q": "MS Excel માં 'VLOOKUP' માં 'V' નો અર્થ શું થાય છે?",
+    "options": ["Variable", "Vertical", "Value", "View"],
+    "correct": 1,
+    "explanation": "VLOOKUP એટલે Vertical Lookup, જે ઊભા (Column-wise) ટેબલમાં મૂલ્ય શોધે છે."
+  },
+  {
+    "q": "MS PowerPoint માં સ્લાઇડ્સ વચ્ચે આવતી એનિમેશન અસરને શું કહેવાય?",
+    "options": ["Animation", "Slide Transition", "Layout", "Master"],
+    "correct": 1,
+    "explanation": "એક સ્લાઇડથી બીજી સ્લાઇડમાં બદલાતી વખતની અસરને Slide Transition કહેવાય છે."
+  },
+  {
+    "q": "MS PowerPoint માં ચાલુ સ્લાઇડની ડુપ્લિકેટ (Duplicate) સ્લાઇડ બનાવવા કઈ કી વપરાય છે?",
+    "options": ["Ctrl + D", "Ctrl + M", "Ctrl + N", "Ctrl + Shift + D"],
+    "correct": 0,
+    "explanation": "પસંદ કરેલી સ્લાઇડની નકલ બનાવવા માટે Ctrl + D શોર્ટકટ કી વપરાય છે."
+  },
+  {
+    "q": "MS PowerPoint માં 'Slide Master' કયા ટેબમાં મળે છે?",
+    "options": ["Design", "Transitions", "View", "Slide Show"],
+    "correct": 2,
+    "explanation": "Slide Master નો વિકલ્પ View ટેબ હેઠળ Master Views માં મળે છે."
+  },
+  {
+    "q": "MS PowerPoint માં પ્રેઝન્ટેશનને માત્ર શો (Show) તરીકે સીધું શરૂ થાય તેવા ફોર્મેટમાં સેવ કરવા કયું એક્સટેન્શન વપરાય છે?",
+    "options": [".pptx", ".ppsx", ".potx", ".odp"],
+    "correct": 1,
+    "explanation": ".ppsx (PowerPoint Show) ફાઇલ ખોલતા જ એડિટિંગ વિન્ડો વગર સીધો સ્લાઇડ શો શરૂ થાય છે."
+  },
+  {
+    "q": "MS Access કયા પ્રકારનું સોફ્ટવેર છે?",
+    "options": ["Word Processor", "Spreadsheet", "Database Management System (DBMS)", "Presentation"],
+    "correct": 2,
+    "explanation": "MS Access એ Relational Database Management System (RDBMS) છે."
+  },
+  {
+    "q": "MS Outlook નો મુખ્ય ઉપયોગ શેના માટે થાય છે?",
+    "options": ["ઈમેલ, કેલેન્ડર અને કોન્ટેક્ટ્સ મેનેજ કરવા", "વેક્ટર ગ્રાફિક્સ બનાવવા", "વિડિયો એડિટિંગ કરવા", "કોડ કમ્પાઈલ કરવા"],
+    "correct": 0,
+    "explanation": "MS Outlook એ Personal Information Manager છે, જે ઈમેલ, કેલેન્ડર અને ટાસ્ક સંભાળે છે."
+  },
+  {
+    "q": "MS Word માં 'Format Painter' કોપી કરવા માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Ctrl + Shift + C", "Ctrl + Alt + C", "Shift + F3", "Ctrl + F3"],
+    "correct": 0,
+    "explanation": "લખાણનું ફોર્મેટિંગ કોપી કરવા Ctrl + Shift + C અને પેસ્ટ કરવા Ctrl + Shift + V વપરાય છે."
+  },
+  {
+    "q": "MS Excel માં '###' એરર સામાન્ય રીતે ક્યારે દેખાય છે?",
+    "options": ["ફોર્મ્યુલા ખોટું હોય ત્યારે", "કોલમની પહોળાઈ (Width) ઓછી હોય ત્યારે", "શૂન્ય વડે ભાગાકાર થાય ત્યારે", "ફાઇલ કરપ્ટ હોય ત્યારે"],
+    "correct": 1,
+    "explanation": "સેલની અંદરની સંખ્યા કે તારીખ સમાવવા જેટલી કોલમની પહોળાઈ ન હોય ત્યારે ### દેખાય છે."
+  },
+  {
+    "q": "MS Word માં 'Change Case' (UPPERCASE / lowercase / Title Case) માટે કઈ શોર્ટકટ કી વપરાય છે?",
+    "options": ["Shift + F3", "Alt + F3", "Ctrl + F3", "F3"],
+    "correct": 0,
+    "explanation": "પસંદ કરેલા લખાણનો Case બદલવા માટે Shift + F3 વપરાય છે."
+  }
+]
