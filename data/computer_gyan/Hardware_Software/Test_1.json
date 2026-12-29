@@ -1,0 +1,302 @@
+[
+  {
+    "q": "કમ્પ્યુટરમાં લેખિત લખાણ અને આંકડાકીય વિગતો દાખલ કરવા માટે વપરાતા આધુનિક QWERTY કી-બોર્ડની શોધ વર્ષ 1868માં કોણે કરી હતી?",
+    "options": [
+      "ડગ્લાસ એંગલબાર્ટ (Douglas Engelbart)",
+      "વિલાર્ડ બોયેલ (Willard Sterling Boyle)",
+      "ક્રિસ્ટોફર લેથમ શોલ્સ (Christopher Sholes)",
+      "ચાર્લ્સ બેબેજ (Charles Babbage Pioneer)"
+    ],
+    "correct": 2,
+    "explanation": "આધુનિક કી-બોર્ડની પેટર્ન અને ઝડપી ટાઈપિંગ માટેનું QWERTY લેઆઉટ વર્ષ 1868માં ક્રિસ્ટોફર લેથમ શોલ્સ દ્વારા વિકસાવવામાં આવ્યું હતું.",
+    "img": null
+  },
+  {
+    "q": "વર્ષ 1986માં IBM કંપની દ્વારા બહારથી જોડી શકાય તેવું કયું પ્રખ્યાત અલગ (Detachable) કી-બોર્ડ 101 કી સાથે રજૂ કરાયું હતું?",
+    "options": [
+      "IBM Model M Keyboard (101-Key)",
+      "IBM Enhanced Keyboard (Pro-Key)",
+      "IBM Touch Key 101 (Classic-Key)",
+      "IBM Magic Board (Standard-Key)"
+    ],
+    "correct": 0,
+    "explanation": "IBM દ્વારા વર્ષ 1986માં '1986 Model M Keyboard' તૈયાર કરાયું હતું જેમાં 101 કી આવેલી હતી.",
+    "img": null
+  },
+  {
+    "q": "સામાન્ય રીતે આજના પ્રમાણભૂત (Standard) કમ્પ્યુટર કી-બોર્ડમાં સરેરાશ કેટલી કી આવેલી હોય છે?",
+    "options": [
+      "આશરે ૮૦ થી ૮૫ કી ની સંખ્યા",
+      "આશરે ૧૪૦ થી ૧૫૦ કી ની સંખ્યા",
+      "આશરે ૫૦ થી ૬૦ કી ની સંખ્યા",
+      "આશરે ૧૦૪ થી ૧૧૦ કી ની સંખ્યા"
+    ],
+    "correct": 3,
+    "explanation": "હાલમાં મળતા સ્ટાન્ડર્ડ કી-બોર્ડમાં સરેરાશ 104 થી 110 જેટલી કી આવેલી હોય છે.",
+    "img": null
+  },
+  {
+    "q": "કી-બોર્ડ પર સૌથી ઉપરની હરોળમાં આવેલી F1 થી F12 સુધીની કી ને કયા નામે ઓળખવામાં આવે છે?",
+    "options": [
+      "મોડિફાયર કી (Modifier Keys)",
+      "ફંક્શન કી (Function Keys)",
+      "નેવિગેશન કી (Navigation Keys)",
+      "ન્યુમેરિક કી (Numeric Keypad)"
+    ],
+    "correct": 1,
+    "explanation": "F1 થી F12 સુધીની કી ને ફંક્શન કી કહેવાય છે, જે વિવિધ સોફ્ટવેરમાં વિશિષ્ટ કાર્યો કરવા માટે વપરાય છે.",
+    "img": null
+  },
+  {
+    "q": "વિન્ડોઝ અને અન્ય મોટાભાગના સોફ્ટવેરમાં 'Help' (સહાય) મેનૂ ઓપન કરવા માટે કઈ ફંક્શન કી વપરાય છે?",
+    "options": [
+      "F1 ફંક્શન કી (Help System)",
+      "F2 ફંક્શન કી (Rename Tool)",
+      "F5 ફંક્શન કી (Refresh Key)",
+      "F12 ફંક્શન કી (Save As Tool)"
+    ],
+    "correct": 0,
+    "explanation": "F1 કી પ્રોગ્રામ પેજને ડાયરેક્ટ Help પેજ પર લઈ જવા માટે પ્રમાણભૂત રીતે વપરાય છે.",
+    "img": null
+  },
+  {
+    "q": "વિન્ડોઝ ફાઈલ એક્સપ્લોરરમાં પસંદ કરેલી ફાઈલ કે ફોલ્ડરનું નામ બદલવા (Rename કરવા) કઈ ફંક્શન કી વપરાય છે?",
+    "options": [
+      "F4 ફંક્શન કી (URL Address Bar)",
+      "F2 ફંક્શન કી (Rename File/Folder)",
+      "F7 ફંક્શન કી (Grammar Checking)",
+      "F9 ફંક્શન કી (Document Refresh)"
+    ],
+    "correct": 1,
+    "explanation": "F2 કી સિલેક્ટ કરેલ ફાઈલ અથવા ફોલ્ડરને Rename કરવા માટે વપરાય છે.",
+    "img": null
+  },
+  {
+    "q": "માઇક્રોસોફ્ટ પાવરપોઇન્ટમાં સ્લાઇડ શો (Slide Show) શરૂ કરવા અથવા વિન્ડોઝ પેજને રિફ્રેશ કરવા કઈ કી વપરાય છે?",
+    "options": [
+      "F3 કી (Search Documents)",
+      "F6 કી (Switch Frame View)",
+      "F5 કી (Slide Show / Refresh)",
+      "F8 કી (Windows Safe Mode)"
+    ],
+    "correct": 2,
+    "explanation": "F5 કી પેજ રિફ્રેશ કરવા અને પાવરપોઇન્ટમાં સ્લાઇડ શો શરૂ કરવા માટે વપરાય છે.",
+    "img": null
+  },
+  {
+    "q": "માઈક્રોસોફ્ટ વર્ડમાં સ્પેલિંગ અને ગ્રામરની ભૂલો તપાસવા (Spelling & Grammar Check) માટે કઈ ફંક્શન કી વપરાય છે?",
+    "options": [
+      "F8 ફંક્શન કી (Selection Mode)",
+      "F10 ફંક્શન કી (Menu Bar Access)",
+      "F11 ફંક્શન કી (Full Screen View)",
+      "F7 ફંક્શન કી (Spelling Check)"
+    ],
+    "correct": 3,
+    "explanation": "MS Word માં સ્પેલિંગ અને ગ્રામર ચેક કરવા F7 કી અને થિસોરસ (Thesaurus) માટે Shift + F7 વપરાય છે.",
+    "img": null
+  },
+  {
+    "q": "માઇક્રોસોફ્ટ વર્ડમાં ચાલુ ડોક્યુમેન્ટને નવા નામે સંગ્રહવા 'Save As' ડાયલોગ બોક્સ ખોલવા કઈ ફંક્શન કી વપરાય છે?",
+    "options": [
+      "F12 કી (Save As Dialog Box)",
+      "F11 કી (Full Browser Screen)",
+      "F10 કી (Focus System Menu)",
+      "F9 કી (Refresh Word Field)"
+    ],
+    "correct": 0,
+    "explanation": "MS Word માં Save As ડાયલોગ બોક્સ ખોલવા F12 કી વપરાય છે.",
+    "img": null
+  },
+  {
+    "q": "વેબ બ્રાઉઝરમાં ફૂલ સ્ક્રીન (Full Screen) મોડ ચાલુ કરવા અથવા ફૂલ સ્ક્રીનમાંથી બહાર નીકળવા કઈ કી વપરાય છે?",
+    "options": [
+      "F6 કી (Browser URL Focus)",
+      "F11 કી (Toggle Full Screen)",
+      "F4 કી (Repeat Last Action)",
+      "F2 કી (Rename Active File)"
+    ],
+    "correct": 1,
+    "explanation": "F11 કી ઇન્ટરનેટ બ્રાઉઝરને ફૂલ સ્ક્રીન કરવા અને તેમાંથી બહાર નીકળવા (Exit) માટે વપરાય છે.",
+    "img": null
+  },
+  {
+    "q": "કી-બોર્ડ પર એકલી વપરાવાને બદલે અન્ય કી સાથે જોડાઈને શોર્ટકટ બનાવતી 'Ctrl', 'Alt' અને 'Shift' કી ને શું કહે છે?",
+    "options": [
+      "ટોગલ કી (Toggle Switch Keys)",
+      "ફંક્શન કી (Function Standard)",
+      "મોડિફાયર કી (Modifier Keys)",
+      "નેવિગેશન કી (Navigation Mode)"
+    ],
+    "correct": 2,
+    "explanation": "Ctrl, Alt અને Shift કી બીજી કી સાથે મળીને ઇનપુટને મોડિફાય કરે છે, તેથી તેને Modifier Keys કહે છે.",
+    "img": null
+  },
+  {
+    "q": "કી-બોર્ડમાં જે કી દબાવવાથી તેનું સ્ટેટસ ON કે OFF બદલાય છે (જેમ કે Caps Lock, Num Lock, Scroll Lock) તેને શું કહેવાય છે?",
+    "options": [
+      "મોડિફાયર કી (Modifier Keys)",
+      "અલ્ફાન્યુમેરિક કી (Data Keys)",
+      "સ્પેશિયલ કી (Special Keys)",
+      "ટોગલ કી (Toggle State Keys)"
+    ],
+    "correct": 3,
+    "explanation": "ટોગલ કી એક જ બટન વડે બે સ્થિતિઓ (ON/OFF) વચ્ચે સ્વિચ કરવાનું કાર્ય કરે છે.",
+    "img": null
+  },
+  {
+    "q": "કી-બોર્ડની સૌથી લાંબી કી કઈ છે, જે શબ્દો વચ્ચે એક અક્ષર જેટલી ખાલી જગ્યા છોડવા માટે વપરાય છે?",
+    "options": [
+      "સ્પેસબાર કી (Spacebar Key)",
+      "એન્ટર કી (Return Enter Key)",
+      "શિફ્ટ કી (Shift Control Key)",
+      "ટેબ કી (Tabulator Step Key)"
+    ],
+    "correct": 0,
+    "explanation": "Spacebar એ સમગ્ર કી-બોર્ડ પર સૌથી લાંબી કી છે જે એક અક્ષરની સ્પેસ આપે છે.",
+    "img": null
+  },
+  {
+    "q": "ટેક્સ્ટ એડિટર કે વર્ડમાં કર્સરને એકસાથે આગળ 5 સ્પેસ (ચોક્કસ ટેબ સ્ટોપ) જેટલું ખસેડવા કઈ કી વપરાય છે?",
+    "options": [
+      "સ્પેસબાર કી (Single Space Key)",
+      "ટેબ કી (Tabulator Spacing Key)",
+      "શિફ્ટ કી (Modifier Shift Key)",
+      "બેકસ્પેસ કી (Delete Text Key)"
+    ],
+    "correct": 1,
+    "explanation": "Tab Key સામાન્ય રીતે 0.5 ઇંચ અથવા 5 અક્ષરો જેટલી જગ્યા એકસાથે આગળ ખસેડે છે.",
+    "img": null
+  },
+  {
+    "q": "લખાણ લખતી વખતે કર્સરની ડાબી બાજુનો (Left side) અક્ષર ભૂંસવા (Delete કરવા) માટે કઈ કી વપરાય છે?",
+    "options": [
+      "ડિલીટ કી (Delete Character)",
+      "એસ્કેપ કી (Cancel Command)",
+      "બેકસ્પેસ કી (Backspace Key)",
+      "એન્ડ કી (Cursor to End Key)"
+    ],
+    "correct": 2,
+    "explanation": "Backspace કર્સરની ડાબી તરફનો અક્ષર ભૂંસે છે જ્યારે Delete કી કર્સરની જમણી બાજુનો અક્ષર ભૂંસે છે.",
+    "img": null
+  },
+  {
+    "q": "લખાણ લખતી વખતે કર્સરની જમણી બાજુનો (Right side) અક્ષર અથવા સિલેક્ટ કરેલી ફાઈલને કાઢી નાખવા કઈ કી વપરાય છે?",
+    "options": [
+      "બેકસ્પેસ કી (Left Side Delete)",
+      "ટેબ કી (Indent Forward Spacing)",
+      "પોઝ બ્રેક કી (System Pause Key)",
+      "ડિલીટ કી (Delete Right / File)"
+    ],
+    "correct": 3,
+    "explanation": "Delete કી કર્સરની જમણી બાજુના અક્ષરને અથવા સિલેક્ટ કરેલા આખા ઓબ્જેક્ટ/ફાઈલને ડિલીટ કરે છે.",
+    "img": null
+  },
+  {
+    "q": "કી-બોર્ડ પર આવેલી એરો કી (Arrow Keys), Home, End, Page Up અને Page Down કઈ શ્રેણીમાં આવે છે?",
+    "options": [
+      "નેવિગેશન કી (Navigation Keys)",
+      "ફંક્શન કી (Function Shortcuts)",
+      "મોડિફાયર કી (Modifier Commands)",
+      "ટોગલ કી (Toggle Switch Buttons)"
+    ],
+    "correct": 0,
+    "explanation": "સ્ક્રીન અથવા ડોક્યુમેન્ટમાં કર્સરને ઉપર-નીચે કે આગળ-પાછળ નેવિગેટ કરવા વપરાતી કી ને Navigation Keys કહેવાય છે.",
+    "img": null
+  },
+  {
+    "q": "કી-બોર્ડ દ્વારા સ્ક્રીન પર દેખાતી વર્તમાન સામગ્રીનો સીધો સ્ક્રીનશોટ લેવા માટે કઈ વિશિષ્ટ કી વપરાય છે?",
+    "options": [
+      "Pause Break Key (System Pause)",
+      "Print Screen (PrtScn) Key",
+      "Scroll Lock Key (Display Lock)",
+      "Esc Key (Cancel Operation)"
+    ],
+    "correct": 1,
+    "explanation": "Print Screen (PrtScn) કી વર્તમાન સ્ક્રીનનો સ્નેપશોટ ક્લિપબોર્ડમાં કોપી કરે છે.",
+    "img": null
+  },
+  {
+    "q": "કમ્પ્યુટર માઉસની શોધ વર્ષ 1964માં કયા અમેરિકન વૈજ્ઞાનિક/સંશોધકે કરી હતી?",
+    "options": [
+      "ક્રિસ્ટોફર શોલ્સ (Keyboard Pioneer)",
+      "વિન્ટ સર્ફ (Internet Co-Founder)",
+      "ડગ્લાસ એંગલબાર્ટ (Douglas Engelbart)",
+      "વિલાર્ડ બોયેલ (Digital Imaging Tech)"
+    ],
+    "correct": 2,
+    "explanation": "ડગ્લાસ એંગલબાર્ટે 1964માં લાકડાના બોક્સવાળું સૌપ્રથમ માઉસ બનાવ્યું હતું.",
+    "img": null
+  },
+  {
+    "q": "શરૂઆતના સમયમાં માઉસ તેની શોધ વખતે ટેકનિકલ ભાષામાં કયા સત્તાવાર નામે ઓળખાતું હતું?",
+    "options": [
+      "Optical Pointer Device (Display)",
+      "Electronic Cursor Guide (Display)",
+      "Digital Hand Controller (Display)",
+      "X-Y Position Indicator for Display"
+    ],
+    "correct": 3,
+    "explanation": "માઉસને મૂળ રૂપે 'X-Y Position Indicator for a Display System' અથવા Computer Aided Display Control તરીકે ઓળખવામાં આવતું હતું.",
+    "img": null
+  },
+  {
+    "q": "જૂના મિકેનિકલ માઉસની નીચે રહેલા રબર/ધાતુના બોલના બદલે LED અને ઓપ્ટિકલ સેન્સર ધરાવતા માઉસને શું કહે છે?",
+    "options": [
+      "ઓપ્ટિકલ માઉસ (Optical Mouse)",
+      "મિકેનિકલ માઉસ (Mechanical)",
+      "ટ્રેકબોલ માઉસ (Trackball Model)",
+      "બાયોમેટ્રિક માઉસ (Biometric)"
+    ],
+    "correct": 0,
+    "explanation": "ઓપ્ટિકલ માઉસમાં નીચે LED લાઇટ અને ડિજિટલ સિગ્નલ પ્રોસેસર (DSP) દ્વારા સપાટી પરની હલનચલન ટ્રેક થાય છે.",
+    "img": null
+  },
+  {
+    "q": "માઉસ વડે કોઈપણ ચોક્કસ આઈકન કે ફાઈલને ઓપન કરવા અથવા લખાણનો આખો શબ્દ સિલેક્ટ કરવા કઈ ક્લિક ક્રિયા વપરાય છે?",
+    "options": [
+      "સિંગલ ક્લિક (Single Click Action)",
+      "ડબલ ક્લિક (Double Click Action)",
+      "રાઇટ ક્લિક (Right Click Context)",
+      "સ્ક્રોલિંગ (Wheel Scrolling Action)"
+    ],
+    "correct": 1,
+    "explanation": "Double Click ફાઈલ કે એપ્લિકેશન ખોલે છે તથા ટેક્સ્ટમાં સંપૂર્ણ શબ્દને સિલેક્ટ કરે છે.",
+    "img": null
+  },
+  {
+    "q": "માઉસ વડે કોઈપણ ફાઈલ કે ફોલ્ડરની ગુણધર્મ વિગતો (Properties) અને શોર્ટકટ કન્ટેક્સ્ટ મેનૂ ખોલવા કયું બટન વપરાય છે?",
+    "options": [
+      "લેફ્ટ માઉસ બટન (Left Button - LMB)",
+      "સ્ક્રોલ વ્હીલ બટન (Wheel Scroll Button)",
+      "રાઈટ માઉસ બટન (Right Click - RMB)",
+      "સાઇડ બેક બટન (Side Navigation Button)"
+    ],
+    "correct": 2,
+    "explanation": "Right Click કરવાથી સિલેક્ટ કરેલી આઈટમનું કન્ટેક્સ્ટ મેનૂ અને Properties ખુલે છે.",
+    "img": null
+  },
+  {
+    "q": "માઉસ દ્વારા કોઈ ઓબ્જેક્ટ પર ક્લિક દબાવી રાખીને તેને સ્ક્રીન પર અન્ય જગ્યાએ ખસેડી છોડી દેવાની ક્રિયાને શું કહે છે?",
+    "options": [
+      "કોપી એન્ડ પેસ્ટ (Clipboard Data)",
+      "કટ એન્ડ સેવ (Remove File Action)",
+      "પોઇન્ટિંગ (Pointer Position Control)",
+      "ડ્રેગ એન્ડ ડ્રોપ (Drag and Drop)"
+    ],
+    "correct": 3,
+    "explanation": "ઓબ્જેક્ટને માઉસ બટન દબાવીને એક સ્થાનથી બીજા સ્થાને લઈ જવાની પ્રક્રિયા Drag and Drop કહેવાય છે.",
+    "img": null
+  },
+  {
+    "q": "કમ્પ્યુટરમાં માઉસ વગર કી-બોર્ડની ન્યુમેરિક કી દ્વારા માઉસ પોઇન્ટર ચલાવવા માટે (Mouse Keys) ઓન કરવાનો શોર્ટકટ કયો છે?",
+    "options": [
+      "Alt + Left Shift + Num Lock",
+      "Ctrl + Alt + Del (Task Manager)",
+      "Ctrl + Shift + Esc (System Task)",
+      "Windows + M (Minimize Windows)"
+    ],
+    "correct": 0,
+    "explanation": "Alt + Left Shift + Num Lock દબાવવાથી વિન્ડોઝમાં કીબોર્ડના ન્યુમેરિક પેડ દ્વારા માઉસ કર્સર કંટ્રોલ કરી શકાય છે.",
+    "img": null
+  }
+]
