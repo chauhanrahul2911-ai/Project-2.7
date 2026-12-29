@@ -1,0 +1,168 @@
+/* --- SCREEN 4: QUIZ LIST CARDS --- */
+.quiz-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 1rem;
+}
+
+.quiz-row-card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 0.9rem 1rem;
+    border: 1px solid rgba(226, 230, 238, 0.8);
+    box-shadow: 0 2px 8px rgba(15, 35, 64, 0.04);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.quiz-row-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--gold);
+}
+
+.quiz-row-card.locked {
+    background: #f8fafc;
+    opacity: 0.85;
+}
+
+.quiz-card-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.quiz-status-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.start-bg { background: #eff6ff; color: #2563eb; }
+.done-bg { background: #f0fdf4; color: #16a34a; }
+.lock-bg { background: #f1f5f9; color: #64748b; }
+
+.quiz-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+}
+
+.quiz-card-title {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--ink);
+}
+
+.stats-pill-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: nowrap;
+}
+
+.status-tag {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+}
+
+/* --- QUIZ CARD ACTION BUTTON, separated by a ticket tear-line --- */
+.quiz-card-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-shrink: 0;
+    padding-left: 12px;
+    border-left: 2px dashed var(--line);
+}
+
+.quiz-action-btn {
+    width: 82px;
+    height: 34px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.btn-play {
+    background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+    color: #2a1c04;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(184, 135, 61, 0.3);
+}
+.btn-retest {
+    background: #eef2ff;
+    color: var(--ink-2);
+    border: 1px solid #c7d2fe;
+}
+.btn-lock { background: #e2e8f0; color: #475569; }
+
+/* --- CLEAN SCORE / TIME BADGES --- */
+.score-pill-clean {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+}
+.time-pill-clean {
+    background: #f8fafc;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+}
+.unattempted-tag {
+    font-size: 0.78rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* --- COMPACT HEADER VARIANT (Screen 4) --- */
+.branch-header-card.compact-header {
+    padding: 1rem 1.2rem;
+}
+.compact-header .header-main-info {
+    margin-bottom: 0.8rem;
+}
+.compact-header .header-icon-box {
+    width: 42px;
+    height: 42px;
+    font-size: 1.3rem;
+}
+.compact-header .header-text-box h1 {
+    font-size: 1.25rem;
+    line-height: 1.2;
+}

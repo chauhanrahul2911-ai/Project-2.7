@@ -1,0 +1,97 @@
+/* 3D ICON CONTAINER BOX (Screen 1: subjects) */
+.card-icon-box {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f0f4f9 0%, #e1e8f0 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.8), 0 2px 6px rgba(0,0,0,0.05);
+}
+.card-img-icon {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    position: absolute;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+}
+
+/* --- SUBJECTS BANNER HEADER CARD (Screen 1) --- */
+.subject-header-card {
+    background: linear-gradient(135deg, #071e3d 0%, #0f2340 50%, #16325c 100%);
+    border-radius: 20px;
+    padding: 1.5rem;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    box-shadow: 0 10px 25px rgba(7, 30, 61, 0.25);
+    margin-bottom: 1.8rem;
+    overflow: visible;
+    border-bottom: 4px solid var(--gold);
+}
+
+.subject-header-left {
+    flex: 1;
+    z-index: 2;
+}
+
+.subject-header-left h1 {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.subject-title-line {
+    width: 45px;
+    height: 4px;
+    background-color: var(--gold-light, #d9a757);
+    border-radius: 4px;
+    margin: 8px 0 10px 0;
+}
+
+.subject-header-left p {
+    font-size: 0.85rem;
+    color: #cbd5e0;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* RIGHT IMAGE CONTAINER */
+.subject-header-right {
+    flex-shrink: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.subject-header-img {
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 18px rgba(0,0,0,0.4));
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 480px) {
+    .subject-header-card {
+        padding: 1.2rem 1rem;
+    }
+    .subject-header-left h1 {
+        font-size: 1.15rem;
+    }
+    .subject-header-left p {
+        font-size: 0.75rem;
+    }
+    .subject-header-img {
+        width: 100px;
+    }
+}

@@ -1,0 +1,19 @@
+/* Chapter serial number chip (Screen 2) — reads like a ticket/stub number */
+.chapter-index {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--gold);
+    background: var(--gold-wash);
+    border: 1px solid #f0dfba;
+    border-radius: 8px;
+    padding: 6px 8px;
+    flex-shrink: 0;
+    letter-spacing: 0.5px;
+}
+.card-title {
+    font-weight: 700;
+    font-size: 1.02rem;
+    color: var(--ink);
+    line-height: 1.3;
+}
