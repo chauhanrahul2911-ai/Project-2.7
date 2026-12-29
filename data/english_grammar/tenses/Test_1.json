@@ -1,0 +1,152 @@
+[
+  {
+    "q": "She ______ to school every morning.",
+    "options": ["go", "goes", "going", "gone"],
+    "correct": 1,
+    "explanation": "રોજિંદી ટેવ કે નિયમિત ક્રિયા માટે Simple Present Tense વપરાય છે. કર્તા 'She' (Third Person Singular) હોવાથી ક્રિયાપદ સાથે -es લાગીને 'goes' બને છે."
+  },
+  {
+    "q": "They ______ cricket when it started raining.",
+    "options": ["play", "played", "were playing", "are playing"],
+    "correct": 2,
+    "explanation": "ભૂતકાળમાં એક ક્રિયા ચાલુ હતી (રમવાની) ત્યારે બીજી ક્રિયા બની (વરસાદ શરૂ થયો), તેથી ચાલુ ક્રિયા માટે Past Continuous Tense ('were playing') વપરાય છે."
+  },
+  {
+    "q": "I ______ this movie before.",
+    "options": ["saw", "have seen", "had see", "am seeing"],
+    "correct": 1,
+    "explanation": "'before' સાથે ભૂતકાળના અનુભવનો વર્તમાન સાથે સંબંધ દર્શાવવા Present Perfect Tense ('have seen') વધુ યોગ્ય છે."
+  },
+  {
+    "q": "By next month, he ______ his project.",
+    "options": ["will finish", "will have finished", "finishes", "is finishing"],
+    "correct": 1,
+    "explanation": "'By + ભવિષ્યનો સમય' (By next month) આવે ત્યારે તે સમય સુધીમાં ક્રિયા પૂર્ણ થઈ જશે તે દર્શાવવા Future Perfect Tense ('will have finished') વપરાય છે."
+  },
+  {
+    "q": "He has been living here ______ 2018.",
+    "options": ["for", "since", "from", "by"],
+    "correct": 1,
+    "explanation": "ચોક્કસ શરૂઆતનું વર્ષ કે સમયબિંદુ (2018) આપેલું હોય ત્યારે 'since' વપરાય છે; જ્યારે સમયગાળો (e.g. 5 years) હોય ત્યારે 'for' વપરાય છે."
+  },
+  {
+    "q": "She bought ______ umbrella yesterday.",
+    "options": ["a", "an", "the", "no article"],
+    "correct": 1,
+    "explanation": "'umbrella' નો ઉચ્ચાર સ્વર ('અ') થી શરૂ થાય છે અને તે એકવચન ગણી શકાય તેવું નામ છે, તેથી indefinite article 'an' આવે છે."
+  },
+  {
+    "q": "______ honest man is respected by all.",
+    "options": ["A", "An", "The", "No article"],
+    "correct": 1,
+    "explanation": "'honest' માં 'h' silent (મૂંગો) છે અને ઉચ્ચાર 'ઓનેસ્ટ' (સ્વર) થાય છે, તેથી 'An' આવે છે."
+  },
+  {
+    "q": "______ Sun rises in the east.",
+    "options": ["A", "An", "The", "No article"],
+    "correct": 2,
+    "explanation": "વિશ્વમાં અद्वितीय (Unique) વસ્તુઓ (Sun, Moon, Earth) ની આગળ definite article 'The' વપરાય છે."
+  },
+  {
+    "q": "The book is ______ the table.",
+    "options": ["in", "on", "at", "into"],
+    "correct": 1,
+    "explanation": "કોઈ સપાટીના સંપર્કમાં સ્થિર રહેલી વસ્તુ માટે 'on' preposition વપરાય છે."
+  },
+  {
+    "q": "He jumped ______ the river to save the child.",
+    "options": ["in", "on", "into", "at"],
+    "correct": 2,
+    "explanation": "બહારથી અંદર તરફ ગતિ (Motion into) દર્શાવવા 'into' વપરાય છે; સ્થિર સ્થિતિ માટે 'in' વપરાય છે."
+  },
+  {
+    "q": "We must divide the sweets ______ the five children.",
+    "options": ["between", "among", "along", "beside"],
+    "correct": 1,
+    "explanation": "બે વ્યક્તિ/વસ્તુ વચ્ચે 'between' અને બેથી વધુ (અહીં 5 બાળકો) વચ્ચે 'among' વપરાય છે."
+  },
+  {
+    "q": "Each of the students ______ a copy of the syllabus.",
+    "options": ["have", "has", "are", "were"],
+    "correct": 1,
+    "explanation": "'Each of + plural noun' આવે ત્યારે કર્તાનો મુખ્ય ભાવ એકવચન ગણાય છે, તેથી 'has' આવે છે."
+  },
+  {
+    "q": "Neither Ravi nor his friends ______ present today.",
+    "options": ["is", "was", "are", "has"],
+    "correct": 2,
+    "explanation": "'Neither...nor' માં ક્રિયાપદ નજીકના કર્તા ('his friends' - બહુવચન) મુજબ આવે છે, તેથી 'are' વપરાય છે."
+  },
+  {
+    "q": "Slow and steady ______ the race.",
+    "options": ["win", "wins", "winning", "won"],
+    "correct": 1,
+    "explanation": "'Slow and steady' એક જ વિચાર/સિદ્ધાંત રજૂ કરે છે, તેથી એકવચન ક્રિયાપદ 'wins' આવે છે."
+  },
+  {
+    "q": "I ______ English for three years before I moved to Mumbai.",
+    "options": ["studied", "had been studying", "have studied", "am studying"],
+    "correct": 1,
+    "explanation": "ભૂતકાળના ચોક્કસ સમય પહેલાં લાંબા સમયથી ચાલતી ક્રિયા દર્શાવવા Past Perfect Continuous Tense ('had been studying') વપરાય છે."
+  },
+  {
+    "q": "Did you ______ the letter yesterday?",
+    "options": ["post", "posted", "posting", "posts"],
+    "correct": 0,
+    "explanation": "પ્રશ્નાર્થ/નકાર વાક્યમાં 'did' આવી જાય પછી મુખ્ય ક્રિયાપદ મૂળ રૂપ (V1 - 'post') માં રહે છે."
+  },
+  {
+    "q": "He is senior ______ me in service.",
+    "options": ["than", "to", "from", "over"],
+    "correct": 1,
+    "explanation": "Latin comparatives (senior, junior, superior, inferior, prefer) સાથે 'than' નહીં પરંતુ 'to' preposition વપરાય છે."
+  },
+  {
+    "q": "We arrived ______ the station on time.",
+    "options": ["in", "at", "to", "on"],
+    "correct": 1,
+    "explanation": "ચોક્કસ નાના સ્થળ કે સ્ટેશન/સ્ટોપ પર પહોંચવા માટે 'arrive at' વપરાય છે; મોટા શહેર/દેશ માટે 'arrive in'."
+  },
+  {
+    "q": "Mathematics ______ an interesting subject.",
+    "options": ["are", "were", "is", "have"],
+    "correct": 2,
+    "explanation": "વિષયોના નામ (Mathematics, Physics, Economics) દેખાવમાં બહુવચન લાગે છતાં અર્થમાં એકવચન હોવાથી 'is' આવે છે."
+  },
+  {
+    "q": "The train ______ before we reached the platform.",
+    "options": ["left", "had left", "has left", "was leaving"],
+    "correct": 1,
+    "explanation": "ભૂતકાળમાં બે ક્રિયાઓમાંથી જે પહેલી પૂરી થઈ હોય ('left') તેના માટે Past Perfect ('had left') અને બીજી માટે Simple Past ('reached') વપરાય છે."
+  },
+  {
+    "q": "She prefers tea ______ coffee.",
+    "options": ["than", "to", "over", "with"],
+    "correct": 1,
+    "explanation": "'prefer' સાથે સરખામણીમાં 'to' વપરાય છે (prefer X to Y)."
+  },
+  {
+    "q": "There ______ many books in the library.",
+    "options": ["is", "was", "are", "has"],
+    "correct": 2,
+    "explanation": "Introductory 'there' વાળા વાક્યમાં ક્રિયાપદ પાછળ આવતા નામ ('many books' - બહુવચન) મુજબ 'are' આવે છે."
+  },
+  {
+    "q": "He has been waiting here ______ two hours.",
+    "options": ["since", "for", "during", "at"],
+    "correct": 1,
+    "explanation": "'two hours' એ સમયગાળો (Duration) છે, તેથી 'for' વપરાય છે."
+  },
+  {
+    "q": "I don't have ______ money left.",
+    "options": ["some", "any", "much", "few"],
+    "correct": 1,
+    "explanation": "નકાર (Negative) અને પ્રશ્નાર્થ વાક્યોમાં સામાન્ય રીતે 'any' વપરાય છે."
+  },
+  {
+    "q": "Water ______ at 100 degrees Celsius.",
+    "options": ["boil", "boils", "is boiling", "boiled"],
+    "correct": 1,
+    "explanation": "વૈજ્ઞાનિક સત્ય (Universal truth) હંમેશા Simple Present Tense માં વ્યક્ત થાય છે, તેથી 'boils'."
+  }
+]

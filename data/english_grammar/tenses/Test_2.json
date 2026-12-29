@@ -1,0 +1,152 @@
+[
+  {
+    "q": "Change to Passive: 'Ram writes a letter.'",
+    "options": ["A letter is written by Ram.", "A letter was written by Ram.", "A letter has written by Ram.", "A letter is being written by Ram."],
+    "correct": 0,
+    "explanation": "Simple Present Active (writes) નું Passive રૂપ 'am/is/are + V3' થાય છે, તેથી 'A letter is written by Ram.' સાચું છે."
+  },
+  {
+    "q": "Change to Passive: 'They are building a bridge.'",
+    "options": ["A bridge is built by them.", "A bridge is being built by them.", "A bridge was being built by them.", "A bridge has been built by them."],
+    "correct": 1,
+    "explanation": "Present Continuous Active (are building) નું Passive રૂપ 'am/is/are + being + V3' થાય છે."
+  },
+  {
+    "q": "Change to Passive: 'Who broke the glass?'",
+    "options": ["By whom was the glass broken?", "Whom was the glass broken by?", "Who was broken the glass?", "By whom is the glass broken?"],
+    "correct": 0,
+    "explanation": "'Who' વાળા Simple Past પ્રશ્નાર્થ વાક્યનું Passive 'By whom + was/were + object + V3' બને છે."
+  },
+  {
+    "q": "Indirect speech of: He said, 'I am tired.'",
+    "options": ["He said that he is tired.", "He said that he was tired.", "He told that he was tired.", "He asked that he was tired."],
+    "correct": 1,
+    "explanation": "Reporting verb ભૂતકાળ ('said') માં હોય ત્યારે 'am' નું 'was' અને 'I' નું 'he' થાય છે."
+  },
+  {
+    "q": "Indirect speech of: She said to me, 'Please open the door.'",
+    "options": ["She ordered me to open the door.", "She requested me to open the door.", "She told me open the door.", "She asked me opening the door."],
+    "correct": 1,
+    "explanation": "Imperative વાક્યમાં 'Please' હોય ત્યારે વિનંતીનો ભાવ હોવાથી 'requested + object + to + V1' વપરાય છે."
+  },
+  {
+    "q": "Indirect speech of: The teacher said, 'Honesty is the best policy.'",
+    "options": ["The teacher said that honesty was the best policy.", "The teacher said that honesty is the best policy.", "The teacher told that honesty is the best policy.", "The teacher asked if honesty is the best policy."],
+    "correct": 1,
+    "explanation": "સાર્વત્રિક સત્ય (Universal truth) હોય ત્યારે Reporting verb ભૂતકાળમાં હોવા છતાં કાળ બદલાતો નથી ('is' જ રહે છે)."
+  },
+  {
+    "q": "You ______ wear a helmet while riding a motorcycle.",
+    "options": ["can", "may", "must", "might"],
+    "correct": 2,
+    "explanation": "કાયદાકીય ફરજ કે કડક નિયમ (Obligation) દર્શાવવા 'must' modal વપરાય છે."
+  },
+  {
+    "q": "______ I borrow your pen for a minute?",
+    "options": ["Must", "May", "Should", "Need"],
+    "correct": 1,
+    "explanation": "વિનમ્ર પરવાનગી માંગવા માટે 'May' સૌથી યોગ્ય modal છે."
+  },
+  {
+    "q": "If it rains, we ______ at home.",
+    "options": ["stay", "will stay", "would stay", "would have stayed"],
+    "correct": 1,
+    "explanation": "First Conditional (If + Present Simple, future simple) મુજબ સંભવિત પરિણામ માટે 'will stay' આવે છે."
+  },
+  {
+    "q": "If I ______ a bird, I would fly in the sky.",
+    "options": ["am", "was", "were", "had been"],
+    "correct": 2,
+    "explanation": "Second Conditional / કાલ્પનિક પરિસ્થિતિ (Hypothetical/Unreal) માં બધા કર્તા સાથે subjunctive 'were' વપરાય છે."
+  },
+  {
+    "q": "If she had studied hard, she ______ the exam.",
+    "options": ["will pass", "would pass", "would have passed", "passed"],
+    "correct": 2,
+    "explanation": "Third Conditional (If + had + V3, would have + V3) ભૂતકાળની ન બનેલી શરત અને પરિણામ દર્શાવે છે."
+  },
+  {
+    "q": "Change to Active: 'The work has been completed by him.'",
+    "options": ["He completed the work.", "He has completed the work.", "He had completed the work.", "He is completing the work."],
+    "correct": 1,
+    "explanation": "'has been + V3' એ Present Perfect Passive છે, તેથી Active માં 'has completed' આવે."
+  },
+  {
+    "q": "He said, 'Where do you live?' (Indirect)",
+    "options": ["He asked where I lived.", "He asked where did I live.", "He said where I live.", "He asked that where I lived."],
+    "correct": 0,
+    "explanation": "WH-પ્રશ્નના Indirect speech માં વાક્યરચના વિધાન (Assertive: subject + verb) રહે છે, પ્રશ્નાર્થ નહીં."
+  },
+  {
+    "q": "You ______ not drive after drinking alcohol.",
+    "options": ["may", "must", "could", "might"],
+    "correct": 1,
+    "explanation": "કડક મનાઈ (Prohibition) દર્શાવવા 'must not' (mustn't) વપરાય છે."
+  },
+  {
+    "q": "She ______ speak four languages fluently.",
+    "options": ["can", "must", "should", "dare"],
+    "correct": 0,
+    "explanation": "ક્ષમતા કે આવડત (Ability) દર્શાવવા 'can' વપરાય છે."
+  },
+  {
+    "q": "Change to Passive: 'Open the window.'",
+    "options": ["Let the window be opened.", "The window is opened.", "Let opened the window.", "Window be open."],
+    "correct": 0,
+    "explanation": "સક્રિય આજ્ઞાર્થ વાક્ય (Imperative) નું Passive 'Let + object + be + V3' થાય છે."
+  },
+  {
+    "q": "He told me that he ______ to Delhi the next day.",
+    "options": ["will go", "would go", "goes", "gone"],
+    "correct": 1,
+    "explanation": "'the next day' (tomorrow નું રૂપાંતર) સાથે Indirect speech માં 'will' નું 'would' થાય છે."
+  },
+  {
+    "q": "We ______ respect our elders.",
+    "options": ["ought to", "can", "might", "need"],
+    "correct": 0,
+    "explanation": "નૈતિક ફરજ (Moral duty) દર્શાવવા 'ought to' અથવા 'should' વપરાય છે."
+  },
+  {
+    "q": "Had I known about the meeting, I ______.",
+    "options": ["will attend", "would have attended", "attend", "am attending"],
+    "correct": 1,
+    "explanation": "'Had I known' એ 'If I had known' નું inversion રૂપ છે, જેનું પરિણામ 'would have attended' થાય છે."
+  },
+  {
+    "q": "Change to Passive: 'Someone has stolen my bag.'",
+    "options": ["My bag has stolen.", "My bag has been stolen.", "My bag was stolen.", "My bag had been stolen."],
+    "correct": 1,
+    "explanation": "અનિશ્ચિત કર્તા ('Someone') ને Passive માં સામાન્ય રીતે પડતો મૂકાય છે અને 'has been stolen' વપરાય છે."
+  },
+  {
+    "q": "They said, 'Hurrah! We won the match.' (Indirect)",
+    "options": ["They exclaimed with joy that they had won the match.", "They said with joy that they won the match.", "They shouted that they win the match.", "They asked that they had won."],
+    "correct": 0,
+    "explanation": "ઉદ્ગારવાચક (Exclamatory) વાક્યમાં આનંદ માટે 'exclaimed with joy' અને 'won' નું 'had won' થાય છે."
+  },
+  {
+    "q": "Unless you work hard, you ______ succeed.",
+    "options": ["will not", "will", "would", "can"],
+    "correct": 0,
+    "explanation": "'Unless' પોતે નકારાર્થક ('if not') છે, તેથી તેની સાથે 'not' આવતું નથી; મુખ્ય વાક્યમાં પરિણામ 'will not succeed' આવે છે."
+  },
+  {
+    "q": "The parcel ______ delivered tomorrow.",
+    "options": ["will be", "is being", "was", "has been"],
+    "correct": 0,
+    "explanation": "'tomorrow' સાથે ભવિષ્યની Passive ક્રિયા માટે 'will be + V3' વપરાય છે."
+  },
+  {
+    "q": "He asked me if I ______ help him.",
+    "options": ["can", "could", "will", "shall"],
+    "correct": 1,
+    "explanation": "Reporting verb 'asked' ભૂતકાળમાં હોવાથી 'can' નું 'could' થાય છે."
+  },
+  {
+    "q": "You ______ better consult a doctor.",
+    "options": ["have", "had", "would", "did"],
+    "correct": 1,
+    "explanation": "'had better + V1' એ મજબૂત સલાહ/ચેતવણી માટે વપરાતી fixed idiom છે."
+  }
+]

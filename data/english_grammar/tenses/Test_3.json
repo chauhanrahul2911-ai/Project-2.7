@@ -1,0 +1,152 @@
+[
+  {
+    "q": "She is very tired, ______ she continues working.",
+    "options": ["so", "yet", "because", "or"],
+    "correct": 1,
+    "explanation": "વિરોધાભાસ (Contrast) દર્શાવવા 'yet' (છતાં પણ) conjunction વપરાય છે."
+  },
+  {
+    "q": "Add a question tag: 'He is a good driver, ______?'",
+    "options": ["is he", "isn't he", "does he", "doesn't he"],
+    "correct": 1,
+    "explanation": "હકાર વાક્ય (Positive statement) નો Question Tag નકાર બને છે: 'is' -> 'isn't he?'."
+  },
+  {
+    "q": "Add a question tag: 'They don't smoke, ______?'",
+    "options": ["do they", "don't they", "are they", "did they"],
+    "correct": 0,
+    "explanation": "નકાર વાક્ય ('don't') નો Question Tag હકાર બને છે: 'do they?'."
+  },
+  {
+    "q": "No sooner did he reach the station ______ the train left.",
+    "options": ["when", "than", "then", "before"],
+    "correct": 1,
+    "explanation": "'No sooner' ની જોડી હંમેશા 'than' સાથે બને છે (Hardly/Scarcely સાથે 'when' આવે)."
+  },
+  {
+    "q": "Hardly had we stepped out ______ it began to rain.",
+    "options": ["than", "when", "so", "but"],
+    "correct": 1,
+    "explanation": "'Hardly / Scarcely' સાથે correlative conjunction તરીકે 'when' વપરાય છે."
+  },
+  {
+    "q": "Identify the part of speech of 'fast' in: 'He runs fast.'",
+    "options": ["Adjective", "Adverb", "Noun", "Verb"],
+    "correct": 1,
+    "explanation": "અહીં 'fast' ક્રિયાપદ ('runs') ની રીત બતાવે છે, તેથી તે Adverb (ક્રિયાવિશેષણ) છે."
+  },
+  {
+    "q": "This is the boy ______ won the gold medal.",
+    "options": ["whom", "which", "who", "whose"],
+    "correct": 2,
+    "explanation": "વ્યક્તિ માટે કર્તા (Subject) તરીકે Relative Pronoun 'who' વપરાય છે."
+  },
+  {
+    "q": "The pen ______ you gave me writes smoothly.",
+    "options": ["who", "whom", "which", "whose"],
+    "correct": 2,
+    "explanation": "નિર્જીવ વસ્તુ ('pen') માટે Relative Pronoun 'which' (અથવા 'that') વપરાય છે."
+  },
+  {
+    "q": "He is ______ rich to help the poor. (Remove 'too' logic)",
+    "options": ["too", "so", "very", "enough"],
+    "correct": 0,
+    "explanation": "નકારાર્થક અતિશયોક્તિ ('too + adjective + to + verb') દર્શાવવા 'too' વપરાય છે (e.g. too weak to walk)."
+  },
+  {
+    "q": "Find the correct comparative degree: 'Iron is ______ than gold.'",
+    "options": ["heavy", "heavier", "heaviest", "more heavy"],
+    "correct": 1,
+    "explanation": "બે વસ્તુઓની સરખામણીમાં 'than' સાથે Comparative degree ('heavier') વપરાય છે."
+  },
+  {
+    "q": "Identify the error: 'One of my friend is a doctor.'",
+    "options": ["One of", "my friend", "is a", "doctor"],
+    "correct": 1,
+    "explanation": "'One of' પછી નામ હંમેશા બહુવચનમાં ('my friends') આવે છે; ક્રિયાપદ એકવચન ('is') રહે છે."
+  },
+  {
+    "q": "Identify the error: 'He discussed about the problem.'",
+    "options": ["He", "discussed", "about", "the problem"],
+    "correct": 2,
+    "explanation": "'discuss' એ transitive verb છે, તેની સાથે સીધું object આવે છે; 'about' preposition વધારાનું/ખોટું છે."
+  },
+  {
+    "q": "What is the plural of 'child'?",
+    "options": ["childs", "children", "childrens", "childes"],
+    "correct": 1,
+    "explanation": "'child' નું અનિયમિત (Irregular) બહુવચન 'children' થાય છે."
+  },
+  {
+    "q": "What is the feminine gender of 'nephew'?",
+    "options": ["niece", "aunt", "cousin", "daughter"],
+    "correct": 0,
+    "explanation": "'nephew' (ભત્રીજો/ભાણેજ) નું સ્ત્રીલિંગ 'niece' (ભત્રીજી/ભાણેજ) થાય છે."
+  },
+  {
+    "q": "Choose the correct synonym of 'Brave'.",
+    "options": ["Coward", "Courageous", "Timid", "Weak"],
+    "correct": 1,
+    "explanation": "'Brave' (બહાદુર) નો સમાનાર્થી 'Courageous' છે; 'Coward' અને 'Timid' વિરોધાર્થી છે."
+  },
+  {
+    "q": "Choose the antonym of 'Ancient'.",
+    "options": ["Old", "Modern", "Historic", "Past"],
+    "correct": 1,
+    "explanation": "'Ancient' (પ્રાચીન) નો વિરુદ્ધાર્થી 'Modern' (આધુનિક) થાય છે."
+  },
+  {
+    "q": "One word substitution: 'A person who writes books.'",
+    "options": ["Editor", "Author", "Publisher", "Critic"],
+    "correct": 1,
+    "explanation": "પુસ્તક લખનારને 'Author' કહેવાય છે."
+  },
+  {
+    "q": "Idiom: 'Once in a blue moon' means:",
+    "options": ["Every night", "Very rarely", "During monsoon", "At midnight"],
+    "correct": 1,
+    "explanation": "'Once in a blue moon' નો અર્થ થાય છે 'ખૂબ જ ભાગ્યે જ' (Very rarely)."
+  },
+  {
+    "q": "Choose the correctly spelled word.",
+    "options": ["Accomodation", "Accommodation", "Acommodation", "Accommadation"],
+    "correct": 1,
+    "explanation": "'Accommodation' માં double 'c' અને double 'm' આવે છે."
+  },
+  {
+    "q": "I am looking forward ______ you.",
+    "options": ["meet", "to meet", "to meeting", "meeting"],
+    "correct": 2,
+    "explanation": "'look forward to' પછી ક્રિયાપદનું -ing રૂપ (Gerund: 'meeting') આવે છે."
+  },
+  {
+    "q": "Let's go for a walk, ______?",
+    "options": ["don't we", "shall we", "do we", "are we"],
+    "correct": 1,
+    "explanation": "'Let's' (Let us) થી શરૂ થતા સૂચનવાળા વાક્યનો Question Tag 'shall we?' થાય છે."
+  },
+  {
+    "q": "She is good ______ English.",
+    "options": ["in", "at", "on", "with"],
+    "correct": 1,
+    "explanation": "કોઈ વિષય કે કૌશલ્યમાં નિપુણતા દર્શાવવા 'good at' preposition વપરાય છે."
+  },
+  {
+    "q": "The luggage ______ too heavy to carry.",
+    "options": ["are", "were", "is", "have"],
+    "correct": 2,
+    "explanation": "'luggage', 'furniture', 'information', 'advice' એ uncountable nouns છે, જેની સાથે એકવચન ક્રિયાપદ ('is') આવે છે."
+  },
+  {
+    "q": "Neither of the two answers ______ correct.",
+    "options": ["are", "were", "is", "have"],
+    "correct": 2,
+    "explanation": "'Neither of' (બેમાંથી એક પણ નહીં) સાથે સામાન્ય રીતે એકવચન ક્રિયાપદ ('is') વપરાય છે."
+  },
+  {
+    "q": "He has been absent ______ Monday.",
+    "options": ["for", "since", "in", "on"],
+    "correct": 1,
+    "explanation": "અઠવાડિયાના ચોક્કસ દિવસ ('Monday') થી શરૂ થતા સમય માટે 'since' વપરાય છે."
+  }
+]
